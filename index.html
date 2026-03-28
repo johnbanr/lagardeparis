@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Garde R&#233;publicaine &#8212; Formulaires de Demande</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Formulaires de demande officiels de la Garde R&#233;publicaine : visites, prestations artistiques, m&#233;dia/presse, privatisations.">
+<link rel="icon" type="image/png" sizes="32x32" href="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Embl%C3%A8me_de_la_Garde_r%C3%A9publicaine.svg/32px-Embl%C3%A8me_de_la_Garde_r%C3%A9publicaine.svg.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Embl%C3%A8me_de_la_Garde_r%C3%A9publicaine.svg/180px-Embl%C3%A8me_de_la_Garde_r%C3%A9publicaine.svg.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --navy:#0C1B3A;
+  --navy-light:#162B55;
+  --gold:#C9A84C;
+  --gold-light:#E8D48B;
+  --gold-dark:#A68A2E;
+  --red:#CE1126;
+  --red-light:#E8384F;
+  --white:#FFFFFF;
+  --cream:#FAF8F2;
+  --text:#1A1A2E;
+  --muted:#5A5A7A;
+  --border:rgba(201,168,76,.2);
+  --serif:'Playfair Display',Georgia,'Times New Roman',serif;
+  --sans:'Inter',system-ui,-apple-system,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;min-height:100vh;display:flex;flex-direction:column}
+body::before{
+  content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg width='80' height='100' viewBox='0 0 80 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M40 10c-2 8-8 14-8 22s4 12 8 16c4-4 8-8 8-16s-6-14-8-22zm0 4c1.5 6 6 11 6 18s-3 9-6 12c-3-3-6-5-6-12s4.5-12 6-18z' fill='%23C9A84C' fill-opacity='0.025'/%3E%3C/svg%3E");
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes float{0%{transform:translateY(0) scale(1)}25%{transform:translateY(-8px) scale(1.05)}50%{transform:translateY(-14px) scale(1)}75%{transform:translateY(-6px) scale(1.03)}100%{transform:translateY(0) scale(1)}}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 20px rgba(201,168,76,.4)) drop-shadow(0 0 60px rgba(201,168,76,.1))}50%{filter:drop-shadow(0 0 35px rgba(201,168,76,.7)) drop-shadow(0 0 80px rgba(201,168,76,.2))}}
+@keyframes shimmerLine{0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes particleRise{0%{transform:translateY(0) scale(1);opacity:.8}100%{transform:translateY(-200px) scale(0);opacity:0}}
+@keyframes borderGlow{0%,100%{box-shadow:0 1px 3px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.02),inset 0 0 0 1px rgba(201,168,76,.08)}50%{box-shadow:0 1px 3px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.02),inset 0 0 0 1px rgba(201,168,76,.2)}}
+@keyframes topLineShimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.fade-up{animation:fadeUp .8s cubic-bezier(.16,1,.3,1) both}
+.fade-up-d1{animation-delay:.1s}.fade-up-d2{animation-delay:.2s}.fade-up-d3{animation-delay:.3s}
+.fade-up-d4{animation-delay:.4s}.fade-up-d5{animation-delay:.5s}.fade-up-d6{animation-delay:.6s}
+
+.header{position:relative;overflow:hidden;background:linear-gradient(170deg,var(--navy) 0%,#0F2242 40%,#132A52 100%);padding:48px 32px 56px;text-align:center}
+.header::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 800px 500px at 50% 80%,rgba(201,168,76,.06) 0%,transparent 70%)}
+.header .fleur-bg{position:absolute;inset:0;z-index:0;overflow:hidden;opacity:.04}
+.header .fleur-bg svg{position:absolute;fill:var(--gold)}
+.header .fleur-bg .fl1{width:140px;top:-30px;left:3%;animation:float 7s ease-in-out infinite;opacity:.7}
+.header .fleur-bg .fl2{width:100px;bottom:0;right:5%;animation:float 9s ease-in-out infinite;animation-delay:-2s;opacity:.5}
+.header .fleur-bg .fl3{width:70px;top:30%;left:78%;animation:float 11s ease-in-out infinite;animation-delay:-4s;opacity:.4}
+.header .particles{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.header .particles span{position:absolute;width:4px;height:4px;background:var(--gold);border-radius:50%;animation:particleRise 4s ease-out infinite;opacity:0}
+.header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--red),var(--gold),var(--red))}
+.header *{position:relative;z-index:1}
+.emblem{width:100px;height:auto;margin:0 auto 20px;animation:glow 4s ease-in-out infinite}
+.header-title{font-family:var(--serif);font-size:clamp(28px,5vw,48px);font-weight:700;color:var(--white);letter-spacing:.02em;line-height:1.15;margin-bottom:8px}
+.header-subtitle{font-family:var(--serif);font-size:clamp(16px,2.5vw,22px);font-weight:400;font-style:italic;color:var(--gold);letter-spacing:.04em;margin-bottom:16px}
+.header-desc{font-size:15px;color:rgba(255,255,255,.5);max-width:520px;margin:0 auto;line-height:1.7;font-weight:400}
+.divider{display:flex;align-items:center;justify-content:center;gap:16px;padding:40px 32px 8px;max-width:800px;margin:0 auto}
+.divider-line{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.3}
+.divider-icon{color:var(--gold);font-size:14px;animation:pulse 3s ease-in-out infinite;letter-spacing:4px}
+.section-title{text-align:center;padding:16px 32px 40px}
+.section-title h2{font-family:var(--serif);font-size:clamp(20px,3vw,28px);font-weight:600;color:var(--navy);letter-spacing:.01em}
+.section-title p{font-size:14px;color:var(--muted);margin-top:6px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:900px;margin:0 auto;padding:0 32px 64px;position:relative;z-index:1}
+.card{position:relative;overflow:hidden;background:var(--white);border:1px solid rgba(201,168,76,.12);border-radius:16px;padding:40px 32px 36px;text-align:center;cursor:pointer;transition:all .4s cubic-bezier(.16,1,.3,1);text-decoration:none;color:inherit;display:block;animation:borderGlow 4s ease-in-out infinite}
+.card:nth-child(2){animation-delay:-1s}.card:nth-child(3){animation-delay:-2s}.card:nth-child(4){animation-delay:-3s}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;transition:height .4s cubic-bezier(.16,1,.3,1);background-size:200% 100%;animation:topLineShimmer 3s linear infinite}
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 40px rgba(12,27,58,.1),0 4px 12px rgba(201,168,76,.08);border-color:rgba(201,168,76,.3)}
+.card:hover::before{height:5px}
+.card-visite::before{background:linear-gradient(90deg,var(--gold),var(--gold-light),var(--gold));background-size:200% 100%}
+.card-mns::before{background:linear-gradient(90deg,var(--red),var(--red-light),var(--red));background-size:200% 100%}
+.card-media::before{background:linear-gradient(90deg,var(--navy),var(--navy-light),var(--navy));background-size:200% 100%}
+.card-privatisation::before{background:linear-gradient(90deg,var(--gold-dark),var(--gold),var(--gold-dark));background-size:200% 100%}
+.card-icon{width:72px;height:72px;margin:0 auto 20px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 15px rgba(0,0,0,.06)}
+/* Hover reveals inner SVG animations via CSS class */
+.card:hover .icon-anim-spin{animation:iconSpin 2s linear infinite}
+.card:hover .icon-anim-note1{animation:noteFloat1 1.5s ease-in-out infinite}
+.card:hover .icon-anim-note2{animation:noteFloat2 1.8s ease-in-out infinite .3s}
+.card:hover .icon-anim-dot{animation:dotPulse 1.2s ease-in-out infinite}
+.card:hover .icon-anim-dot2{animation:dotPulse 1.2s ease-in-out infinite .4s}
+.card:hover .icon-anim-glow{animation:templeGlow 2s ease-in-out infinite}
+@keyframes iconSpin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+@keyframes noteFloat1{0%,100%{opacity:0;transform:translate(0,0) scale(.6)}30%{opacity:1;transform:translate(-8px,-12px) scale(1)}70%{opacity:.6;transform:translate(-14px,-20px) scale(.8)}100%{opacity:0;transform:translate(-16px,-28px) scale(.5)}}
+@keyframes noteFloat2{0%,100%{opacity:0;transform:translate(0,0) scale(.6)}30%{opacity:1;transform:translate(6px,-10px) scale(1)}70%{opacity:.6;transform:translate(10px,-18px) scale(.8)}100%{opacity:0;transform:translate(12px,-26px) scale(.5)}}
+@keyframes dotPulse{0%,100%{opacity:.3;r:1.5}50%{opacity:1;r:2.5}}
+@keyframes templeGlow{0%,100%{opacity:.15}50%{opacity:.5}}
+.card-visite .card-icon{background:linear-gradient(135deg,rgba(201,168,76,.1),rgba(201,168,76,.05))}
+.card-mns .card-icon{background:linear-gradient(135deg,rgba(206,17,38,.08),rgba(206,17,38,.03))}
+.card-media .card-icon{background:linear-gradient(135deg,rgba(12,27,58,.08),rgba(12,27,58,.03))}
+.card-privatisation .card-icon{background:linear-gradient(135deg,rgba(166,138,46,.1),rgba(166,138,46,.05))}
+.card-icon svg{width:32px;height:32px}
+.card-title{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--navy);margin-bottom:10px;letter-spacing:.01em}
+.card-desc{font-size:13.5px;color:var(--muted);line-height:1.65;margin-bottom:24px;min-height:44px}
+.card-cta{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:12px 28px;border-radius:8px;transition:all .3s ease}
+.card-visite .card-cta{background:var(--gold);color:var(--white)}.card-visite:hover .card-cta{background:var(--gold-dark)}
+.card-mns .card-cta{background:var(--red);color:var(--white)}.card-mns:hover .card-cta{background:#B50E21}
+.card-media .card-cta{background:var(--navy);color:var(--white)}.card-media:hover .card-cta{background:#081530}
+.card-privatisation .card-cta{background:var(--gold-dark);color:var(--white)}.card-privatisation:hover .card-cta{background:#8A7225}
+.card-cta svg{width:16px;height:16px;transition:transform .3s ease}
+.card:hover .card-cta svg{transform:translateX(3px)}
+
+/* Form view */
+#home-view{transition:opacity .3s ease}
+#form-view{display:none;flex:1;flex-direction:column;position:relative;z-index:1}
+#form-view.active{display:flex}
+#home-view.hidden{display:none}
+.form-topbar{display:flex;align-items:center;gap:16px;padding:16px 32px;background:var(--white);border-bottom:1px solid rgba(201,168,76,.15);box-shadow:0 1px 4px rgba(0,0,0,.04);position:relative;z-index:2}
+.back-btn{display:inline-flex;align-items:center;gap:8px;background:none;border:1.5px solid var(--border);padding:8px 18px;border-radius:8px;font-size:13px;font-weight:600;color:var(--navy);cursor:pointer;transition:all .2s ease;font-family:var(--sans)}
+.back-btn:hover{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.back-btn svg{width:16px;height:16px}
+.form-label{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--navy)}
+.form-label-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:10px;vertical-align:middle}
+.form-label-dot.visite{background:var(--gold)}.form-label-dot.mns{background:var(--red)}.form-label-dot.media{background:var(--navy)}.form-label-dot.privatisation{background:var(--gold-dark)}
+.form-iframe-wrapper{flex:1;display:flex;flex-direction:column;padding:0;overflow:hidden;position:relative}
+.form-iframe-wrapper iframe{flex:1;width:100%;border:none;min-height:calc(100vh - 120px);margin-bottom:-80px;clip-path:inset(0 0 80px 0)}
+.form-loading{display:flex;align-items:center;justify-content:center;flex:1;min-height:400px;color:var(--muted);font-size:14px}
+.form-loading::after{content:'Chargement du formulaire...';animation:fadeIn .5s ease both}
+
+.footer{margin-top:auto;padding:32px;text-align:center;border-top:1px solid rgba(201,168,76,.1);position:relative;z-index:1}
+.footer p{font-size:12px;color:var(--muted);line-height:1.7}
+.footer a{color:var(--gold-dark);text-decoration:none}.footer a:hover{text-decoration:underline}
+@media(max-width:700px){
+  .cards{grid-template-columns:1fr;gap:16px;padding:0 20px 48px}
+  .header{padding:36px 20px 44px}.emblem{width:80px}
+  .card{padding:32px 24px 28px}.divider{padding:32px 20px 4px}
+  .section-title{padding:12px 20px 28px}.form-topbar{padding:12px 16px}.form-label{font-size:15px}
+}
+@media(max-width:380px){.header-title{font-size:24px}.card-title{font-size:18px}}
+</style>
+</head>
+<body>
+
+<div id="home-view">
+  <header class="header">
+    <div class="particles" id="particles"></div>
+    <div class="fleur-bg">
+      <svg class="fl1" viewBox="0 0 100 140"><path d="M50 0c-5 20-20 35-20 55s10 25 20 35c10-10 20-15 20-35S55 20 50 0zM50 130c-3-8-15-15-15-30s8-20 15-25c7 5 15 10 15 25s-12 22-15 30z"/></svg>
+      <svg class="fl2" viewBox="0 0 100 140"><path d="M50 0c-5 20-20 35-20 55s10 25 20 35c10-10 20-15 20-35S55 20 50 0zM50 130c-3-8-15-15-15-30s8-20 15-25c7 5 15 10 15 25s-12 22-15 30z"/></svg>
+      <svg class="fl3" viewBox="0 0 100 140"><path d="M50 0c-5 20-20 35-20 55s10 25 20 35c10-10 20-15 20-35S55 20 50 0zM50 130c-3-8-15-15-15-30s8-20 15-25c7 5 15 10 15 25s-12 22-15 30z"/></svg>
+    </div>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Embl%C3%A8me_de_la_Garde_r%C3%A9publicaine.svg/500px-Embl%C3%A8me_de_la_Garde_r%C3%A9publicaine.svg.png" alt="Embl&#232;me de la Garde R&#233;publicaine" class="emblem fade-up">
+    <h1 class="header-title fade-up fade-up-d1">Garde R&#233;publicaine</h1>
+    <p class="header-subtitle fade-up fade-up-d2">Bureau de Rayonnement</p>
+    <p class="header-desc fade-up fade-up-d3">S&#233;lectionnez le type de demande correspondant &#224; votre projet pour acc&#233;der au formulaire d&#233;di&#233;.</p>
+  </header>
+  <div class="divider fade-up fade-up-d3"><span class="divider-line"></span><span class="divider-icon">&#9830; &#9830; &#9830;</span><span class="divider-line"></span></div>
+  <div class="section-title fade-up fade-up-d4"><h2>Formulaires de Demande</h2><p>Choisissez la cat&#233;gorie qui correspond &#224; votre besoin</p></div>
+  <div class="cards">
+    <a href="#" onclick="openForm('visite','Visite','https://docs.getgrist.com/forms/oqM8tDDbpNYQQ4rty3mqXD/91');return false;" class="card card-visite fade-up fade-up-d3">
+      <div class="card-icon"><svg viewBox="0 0 32 32" fill="none"><path d="M16 3C10.5 3 6 7.5 6 13c0 7.5 10 16 10 16s10-8.5 10-16c0-5.5-4.5-10-10-10zm0 13.5c-1.9 0-3.5-1.6-3.5-3.5s1.6-3.5 3.5-3.5 3.5 1.6 3.5 3.5-1.6 3.5-3.5 3.5z" fill="#C9A84C"/><circle class="icon-anim-spin" cx="16" cy="13" r="2" fill="none" stroke="#C9A84C" stroke-width=".5" stroke-dasharray="2 2" opacity="0" style="transform-origin:16px 13px"/></svg></div>
+      <h3 class="card-title">Visite</h3>
+      <p class="card-desc">Demande de visite des installations de la Garde R&#233;publicaine : quartiers, &#233;curies, ateliers.</p>
+      <span class="card-cta">R&#233;server une visite <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+    <a href="#" onclick="openForm('mns','Prestation Artistique','https://docs.getgrist.com/forms/bxuaQ6svewj6c2hKbqffww/90');return false;" class="card card-mns fade-up fade-up-d4">
+      <div class="card-icon"><svg viewBox="0 0 32 32" fill="none"><path d="M26 6v14a4 4 0 11-4-4h2V10l-12 3v9a4 4 0 11-4-4h2V8l16-4v2z" fill="#CE1126"/><text class="icon-anim-note1" x="22" y="8" font-size="7" fill="#CE1126" opacity="0">&#9835;</text><text class="icon-anim-note2" x="18" y="12" font-size="5" fill="#CE1126" opacity="0">&#9833;</text></svg></div>
+      <h3 class="card-title">Prestation Artistique</h3>
+      <p class="card-desc">Concert, c&#233;r&#233;monie, &#233;v&#233;nement officiel : formations musicales et &#233;questres de la Garde.</p>
+      <span class="card-cta">Demander une prestation <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+    <a href="#" onclick="openForm('media','M&#233;dia / Presse','https://docs.getgrist.com/forms/hAucFb1eorGC2CBeQKj61j/98');return false;" class="card card-media fade-up fade-up-d5">
+      <div class="card-icon"><svg viewBox="0 0 32 32" fill="none"><path d="M6 8a2 2 0 012-2h16a2 2 0 012 2v12a2 2 0 01-2 2h-5l-3 4-3-4H8a2 2 0 01-2-2V8z" fill="#0C1B3A"/><rect x="10" y="10" width="12" height="2" rx="1" fill="#fff"/><rect x="10" y="14" width="8" height="2" rx="1" fill="#fff" opacity=".6"/><circle class="icon-anim-dot" cx="10" cy="18" r="1.5" fill="#fff" opacity=".3"/><circle class="icon-anim-dot2" cx="14" cy="18" r="1.5" fill="#fff" opacity=".3"/><circle class="icon-anim-dot" cx="18" cy="18" r="1.5" fill="#fff" opacity=".3" style="animation-delay:.8s"/></svg></div>
+      <h3 class="card-title">M&#233;dia / Presse</h3>
+      <p class="card-desc">Interview, reportage, tournage, couverture m&#233;diatique au sein de la Garde R&#233;publicaine.</p>
+      <span class="card-cta">Contacter le bureau presse <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+    <a href="#" onclick="openForm('privatisation','Privatisation','https://docs.getgrist.com/forms/kka8Tde1c4ckjw25hzm423/93');return false;" class="card card-privatisation fade-up fade-up-d6">
+      <div class="card-icon"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4l12 6v2H4v-2l12-6z" fill="#A68A2E"/><rect x="7" y="14" width="4" height="10" rx="1" fill="#C9A84C"/><rect x="14" y="14" width="4" height="10" rx="1" fill="#C9A84C"/><rect x="21" y="14" width="4" height="10" rx="1" fill="#C9A84C"/><rect x="4" y="24" width="24" height="3" rx="1" fill="#A68A2E"/><rect class="icon-anim-glow" x="4" y="3" width="24" height="24" rx="2" fill="#C9A84C" opacity=".15"/></svg></div>
+      <h3 class="card-title">Privatisation</h3>
+      <p class="card-desc">Location d'espaces prestigieux pour r&#233;ceptions, galas, &#233;v&#233;nements priv&#233;s d'exception.</p>
+      <span class="card-cta">Privatiser un espace <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+  </div>
+  <footer class="footer"><p>Garde R&#233;publicaine &#8212; Gendarmerie Nationale<br>Bureau de Rayonnement<br><a href="https://www.gendarmerie.interieur.gouv.fr/notre-institution/notre-organisation/la-garde-republicaine" target="_blank" rel="noopener">Site officiel de la Garde R&#233;publicaine</a></p></footer>
+</div>
+
+<div id="form-view">
+  <div class="form-topbar">
+    <button class="back-btn" onclick="closeForm()"><svg viewBox="0 0 16 16" fill="none"><path d="M13 8H3m0 0l4-4M3 8l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Retour</button>
+    <span class="form-label"><span class="form-label-dot" id="form-dot"></span><span id="form-title"></span></span>
+  </div>
+  <div class="form-iframe-wrapper">
+    <div class="form-loading" id="form-loading"></div>
+    <iframe id="form-iframe" title="Formulaire" style="display:none" onload="document.getElementById('form-loading').style.display='none';this.style.display='block';"></iframe>
+  </div>
+</div>
+
+<script>
+function openForm(type,title,url){
+  document.getElementById('home-view').classList.add('hidden');
+  document.getElementById('form-view').classList.add('active');
+  document.getElementById('form-title').textContent=title;
+  document.getElementById('form-dot').className='form-label-dot '+type;
+  document.getElementById('form-loading').style.display='flex';
+  var f=document.getElementById('form-iframe');f.style.display='none';f.src=url;
+  window.scrollTo(0,0);
+}
+function closeForm(){
+  document.getElementById('form-view').classList.remove('active');
+  document.getElementById('home-view').classList.remove('hidden');
+  document.getElementById('form-iframe').src='';
+  window.scrollTo(0,0);
+}
+// Gold particles
+(function(){
+  var c=document.getElementById('particles');if(!c)return;
+  function spawn(){
+    var p=document.createElement('span');
+    p.style.left=Math.random()*100+'%';
+    p.style.bottom='-4px';
+    p.style.width=p.style.height=(2+Math.random()*4)+'px';
+    p.style.animationDuration=(3+Math.random()*3)+'s';
+    p.style.animationDelay=Math.random()*2+'s';
+    p.style.opacity=(.3+Math.random()*.5).toString();
+    c.appendChild(p);
+    setTimeout(function(){p.remove()},6000);
+  }
+  setInterval(spawn,400);
+  for(var i=0;i<8;i++)setTimeout(spawn,i*200);
+})();
+</script>
+</body>
+</html>
